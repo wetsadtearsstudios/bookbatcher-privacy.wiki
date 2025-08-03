@@ -18,4 +18,4 @@ BookBatcher does not set up accounts, analytics, crash reporting, or cloud stora
 * **FFmpeg & AtomicParsley** – bundled command-line tools that run locally and never contact external servers.
 
 ## Contact
-If you have privacy questions, email **support@bookbatcher.app**.
+If you have privacy questions, email **bookbatcher@icloud.com**.
